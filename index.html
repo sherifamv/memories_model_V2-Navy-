@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Love 🤍</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <!-- Canvas for floating particle constellation -->
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Today is all about you</p>
+      <h1 class="hero-title">
+        <span class="typewriter" id="typewriter-text"></span><span class="cursor">|</span>
+      </h1>
+      <p class="hero-subtitle">A day as extraordinary as the person living it.</p>
+      <a href="#message" class="cta-btn">
+        <span>Open Your Letter</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Decorative gold rings -->
+    <div class="hero-ring ring-1"></div>
+    <div class="hero-ring ring-2"></div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       MESSAGE SECTION
+  ═══════════════════════════════════════ -->
+  <section id="message" class="section fade-section">
+    <div class="section-label">A Letter For You</div>
+    <div class="message-card reveal">
+      <div class="message-decoration top-left"></div>
+      <div class="message-decoration bottom-right"></div>
+      <p class="message-salutation">My Dearest Love,</p>
+      <p class="message-body">
+        On this beautiful day, I want to pause and tell you something you deserve to hear
+        every single morning: you are the most remarkable person I have ever known.
+        The way you laugh, the way you care, the way you make every ordinary moment feel
+        like something worth remembering — it all takes my breath away.
+      </p>
+      <p class="message-body">
+        Loving you has been the greatest adventure of my life. You have made me better,
+        braver, and more grateful for the world simply by being in it. Today is your day —
+        and every day I get to spend with you feels like a gift I never deserved but will
+        always cherish.
+      </p>
+      <p class="message-body">
+        Happy Birthday, my love. May this year bring you everything your beautiful heart desires.
+      </p>
+      <p class="message-sign">Forever yours, with all my love. 🤍</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       REASONS I LOVE YOU
+  ═══════════════════════════════════════ -->
+  <section id="reasons" class="section alt-bg fade-section">
+    <div class="section-label">From the Heart</div>
+    <h2 class="section-title reveal">Reasons I Love You</h2>
+    <p class="section-subtitle reveal">A few of the countless reasons…</p>
+
+    <div class="reasons-grid">
+      <div class="reason-card reveal">
+        <div class="reason-icon">✦</div>
+        <p>The way your eyes light up when you talk about the things you love.</p>
+      </div>
+      <div class="reason-card reveal">
+        <div class="reason-icon">✦</div>
+        <p>Your laugh — genuine, free, and completely contagious.</p>
+      </div>
+      <div class="reason-card reveal">
+        <div class="reason-icon">✦</div>
+        <p>How you make everyone around you feel seen and cared for.</p>
+      </div>
+      <div class="reason-card reveal">
+        <div class="reason-icon">✦</div>
+        <p>The quiet strength you carry, even when things are hard.</p>
+      </div>
+      <div class="reason-card reveal">
+        <div class="reason-icon">✦</div>
+        <p>The way you turn ordinary evenings into memories I replay for years.</p>
+      </div>
+      <div class="reason-card reveal">
+        <div class="reason-icon">✦</div>
+        <p>Simply being you — there's truly no one else like you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       MEMORIES GALLERY
+  ═══════════════════════════════════════ -->
+  <section id="memories" class="section fade-section">
+    <div class="section-label">Our Story</div>
+    <h2 class="section-title reveal">Our Memories</h2>
+    <p class="section-subtitle reveal">Every picture, a chapter. Every moment, forever.</p>
+
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- Images injected by script.js -->
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lb-close" aria-label="Close">✕</button>
+    <button class="lightbox-nav lb-prev" id="lb-prev" aria-label="Previous">‹</button>
+    <div class="lightbox-track" id="lb-track">
+      <!-- Slides injected by script.js -->
+    </div>
+    <button class="lightbox-nav lb-next" id="lb-next" aria-label="Next">›</button>
+    <div class="lightbox-dots" id="lb-dots"></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       TIMELINE
+  ═══════════════════════════════════════ -->
+  <section id="timeline" class="section alt-bg fade-section">
+    <div class="section-label">Our Journey</div>
+    <h2 class="section-title reveal">Favourite Memories</h2>
+    <p class="section-subtitle reveal">The moments that became our story.</p>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="tl-date">The Beginning</span>
+          <p class="tl-text">The very first time I saw you, I knew something in my world had quietly, permanently shifted.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="tl-date">Our First Adventure</span>
+          <p class="tl-text">We got wonderfully lost together, and I realized I wanted to be lost with you forever.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="tl-date">A Quiet Evening</span>
+          <p class="tl-text">Nothing extraordinary happened — and yet it became one of my most treasured memories. That's what you do.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="tl-date">Right Now</span>
+          <p class="tl-text">On your birthday, I get to tell you: every moment with you has been the highlight of my life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       QUOTES
+  ═══════════════════════════════════════ -->
+  <section id="quotes" class="section fade-section">
+    <div class="section-label">Words of Love</div>
+    <h2 class="section-title reveal">Said Better Than I Could</h2>
+
+    <div class="quotes-carousel" id="quotes-carousel">
+      <div class="quote-slide active">
+        <blockquote>
+          "You are my today and all of my tomorrows."
+          <cite>— Leo Christopher</cite>
+        </blockquote>
+      </div>
+      <div class="quote-slide">
+        <blockquote>
+          "In all the world, there is no heart for me like yours."
+          <cite>— Maya Angelou</cite>
+        </blockquote>
+      </div>
+      <div class="quote-slide">
+        <blockquote>
+          "I have found the one whom my soul loves."
+          <cite>— Song of Solomon</cite>
+        </blockquote>
+      </div>
+      <div class="quote-slide">
+        <blockquote>
+          "Whatever our souls are made of, yours and mine are the same."
+          <cite>— Emily Brontë</cite>
+        </blockquote>
+      </div>
+    </div>
+    <div class="quote-dots" id="quote-dots"></div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HAPPY BIRTHDAY REVEAL
+  ═══════════════════════════════════════ -->
+  <section id="birthday" class="section alt-bg fade-section">
+    <canvas id="confetti-canvas"></canvas>
+    <div class="birthday-inner">
+      <div class="birthday-reveal reveal">
+        <div class="hb-glow"></div>
+        <p class="hb-eyebrow">Today, the world celebrates</p>
+        <h2 class="hb-title">Happy Birthday</h2>
+        <p class="hb-name" id="hb-name">My Love 🤍</p>
+        <p class="hb-sub">Wishing you a day filled with joy, warmth, and every beautiful thing you deserve.</p>
+        <button class="celebrate-btn" id="celebrate-btn">Celebrate! 🎉</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer id="footer" class="fade-section">
+    <div class="footer-inner reveal">
+      <div class="footer-heart">🤍</div>
+      <p class="footer-msg">Made with love, just for you.</p>
+      <p class="footer-sub">
+        Every pixel on this page is a reminder of how much you mean to me.
+        <br/>Happy Birthday — now and always.
+      </p>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">With all my heart &nbsp;·&nbsp; Forever</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
